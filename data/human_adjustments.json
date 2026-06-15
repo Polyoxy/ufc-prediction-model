@@ -1,0 +1,12 @@
+{
+  "gaethje_vs_topuria_gaethje": {
+    "adjustment_id": "gaethje_vs_topuria_gaethje",
+    "fight_name": "gaethje_vs_topuria",
+    "fighter_name": "gaethje",
+    "adjustment_pct": 8.5,
+    "reason": "Age/mileage not weighted enough in model. Elite cardio + durability hold up under pressure. Topuria's chin hasn't been severely tested.",
+    "confidence": "high",
+    "timestamp": "2024-06-14T22:30:00Z",
+    "tags": ["age", "cardio", "durability", "matchup"]
+  }
+}
